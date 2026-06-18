@@ -1,0 +1,43 @@
+:root {
+  --app-bg-start: #eef4ff;
+  --app-bg-end: #f8fafc;
+  --app-surface: rgba(255, 255, 255, 0.78);
+  --app-surface-strong: rgba(255, 255, 255, 0.92);
+  --app-border: rgba(15, 23, 42, 0.08);
+  --app-text: #0f172a;
+  --app-text-muted: #64748b;
+  --app-primary: #0f766e;
+  --app-primary-strong: #115e59;
+  --app-accent: #7c3aed;
+  --app-shadow: 0 30px 80px rgba(15, 23, 42, 0.12);
+}
+
+.theme-dark {
+  --app-bg-start: #06131f;
+  --app-bg-end: #0b1726;
+  --app-surface: rgba(15, 23, 42, 0.82);
+  --app-surface-strong: rgba(15, 23, 42, 0.92);
+  --app-border: rgba(148, 163, 184, 0.14);
+  --app-text: #e2e8f0;
+  --app-text-muted: #94a3b8;
+  --app-primary: #2dd4bf;
+  --app-primary-strong: #14b8a6;
+  --app-accent: #8b5cf6;
+  --app-shadow: 0 30px 80px rgba(2, 6, 23, 0.45);
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.glass-surface {
+  background: var(--app-surface);
+  border: 1px solid var(--app-border);
+  box-shadow: var(--app-shadow);
+  backdrop-filter: blur(24px);
+}
+
+.soft-card {
+  background: var(--app-surface-strong);
+  border: 1px solid var(--app-border);
+}
